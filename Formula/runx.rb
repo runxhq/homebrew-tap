@@ -4,28 +4,28 @@
 class Runx < Formula
   desc "Native governed runtime for agent skills, tools, workflows, and packets."
   homepage "https://runx.ai"
-  version "0.12.0"
+  version "0.12.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/runxhq/runx/releases/download/cli-v0.12.0/runx-0.12.0-aarch64-apple-darwin.tar.gz"
-      sha256 "68953c83c9c95fa735658610576989d800b3ba0d9163ad7a788285c43b74b9e1"
+      url "https://github.com/runxhq/runx/releases/download/cli-v0.12.1/runx-0.12.1-aarch64-apple-darwin.tar.gz"
+      sha256 "1145785bf31645894b428d0977c76ec35b97abff874f1f387869a27b75607cc4"
     end
     on_intel do
-      url "https://github.com/runxhq/runx/releases/download/cli-v0.12.0/runx-0.12.0-x86_64-apple-darwin.tar.gz"
-      sha256 "0d2e8e5909643d71262afbc1a99f9c54b98b6fd18977d53be04585bfe4eb5f25"
+      url "https://github.com/runxhq/runx/releases/download/cli-v0.12.1/runx-0.12.1-x86_64-apple-darwin.tar.gz"
+      sha256 "484079560a4736435bb8de10c99e91f18aa796faa5b4f9aec98641e9c09fa0aa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/runxhq/runx/releases/download/cli-v0.12.0/runx-0.12.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ec513e347f513468de3ae07f520eb51cbceba8408e3e9b76dfa10e55b33e3af5"
+      url "https://github.com/runxhq/runx/releases/download/cli-v0.12.1/runx-0.12.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "ecea33e6cbaca1a69124faa127609fbae9be9e21c523438bc30097bb0967ce02"
     end
     on_intel do
-      url "https://github.com/runxhq/runx/releases/download/cli-v0.12.0/runx-0.12.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e2ef4de561ab8e67b8205961ae15cc7baa132b843d19c4b30b88f7680a4513dc"
+      url "https://github.com/runxhq/runx/releases/download/cli-v0.12.1/runx-0.12.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "65ab9ec28fe3524ff06b07037d5af367c8b0f68be149e42bd06d61a6440e6bef"
     end
   end
 
